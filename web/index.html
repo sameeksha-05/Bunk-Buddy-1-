@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bunk Buddy</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/fun.css">
+</head>
+<body>
+  <header>
+    <h1>🎒 Bunk Buddy</h1>
+    <p><span id="hello"></span> <button id="logout" type="button">Log out 👋</button></p>
+    <p>Can you safely miss tomorrow's class?</p>
+    <nav><a href="#dashboard">Dashboard</a><a href="#mark">Classes</a><a href="#whatif">What if</a><a href="#start">Start</a></nav>
+  </header>
+  <main>
+    <button id="buddy" class="buddy" type="button">
+      <span class="panda">🐼<span id="pandaFace"></span></span>
+      <strong id="overall"></strong>
+      <span id="speech"></span>
+      <small>Tap me!</small>
+    </button>
+    <p id="message" role="status" hidden></p>
+
+    <section id="dashboard">
+      <h2>Dashboard</h2>
+      <div id="cards" class="cards"></div>
+    </section>
+
+    <section id="mark">
+      <h2>Classes of the day 📅</h2>
+      <div class="dayPicker">
+        <label>Date <input id="dayDate" type="date" required></label>
+        <label id="followLabel" hidden>Saturday follows <select id="follow">
+          <option value="0">Monday</option><option value="1">Tuesday</option><option value="2">Wednesday</option>
+          <option value="3">Thursday</option><option value="4">Friday</option>
+        </select></label>
+      </div>
+      <div id="classes" class="classes"></div>
+      <div class="actions">
+        <button id="allPresent" class="yes" type="button">✅ All unmarked present</button>
+        <button id="allAbsent" class="no" type="button">❌ All unmarked absent</button>
+      </div>
+    </section>
+
+    <section id="whatif">
+      <h2>What if?</h2>
+      <form id="whatForm">
+        <label>Subject <select name="subject" class="subjects"></select></label>
+        <label>Classes I attend <input name="attend" type="number" min="0" max="200" value="0" required></label>
+        <label>Classes I miss <input name="miss" type="number" min="0" max="200" value="1" required></label>
+        <button>Check</button>
+      </form>
+      <p id="whatResult" class="result"></p>
+    </section>
+
+    <section id="start">
+      <h2>Starting count 🔢</h2>
+      <p>Already attended classes before using Bunk Buddy? Enter them once per subject.</p>
+      <form id="startForm">
+        <label>Subject <select name="subject" class="subjects"></select></label>
+        <label>Attended so far <input name="attended" type="number" min="0" max="1000" value="0" required></label>
+        <label>Total held so far <input name="total" type="number" min="0" max="1000" value="0" required></label>
+        <button>Save</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Add subject</h2>
+      <form id="subjectForm">
+        <label>Name <input name="name" maxlength="15" required></label>
+        <label class="check"><input name="lab" type="checkbox"> Has a lab</label>
+        <button>Add</button>
+      </form>
+      <button id="reset" class="danger" type="button">Clear all data</button>
+    </section>
+  </main>
+  <footer>Duty leave and medical leave are counted as present. 🔴 below 75% · 🟡 75% to below 85% · 🟢 85% and above</footer>
+  <script src="js/api.js"></script>
+  <div id="popup" class="overlay" role="dialog" aria-modal="true" hidden>
+    <div class="popup-box">
+      <div id="popupEmoji"></div>
+      <h2 id="popupTitle"></h2>
+      <p id="popupText"></p>
+      <button id="popupClose" type="button">Okay 🫡</button>
+    </div>
+  </div>
+  <script src="js/fun.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>

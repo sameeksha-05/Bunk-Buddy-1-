@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f2f5f7; color: #17202a; }
+header { background: #0f766e; color: #fff; padding: 24px 16px; text-align: center; }
+header h1 { margin: 0; font-size: 2rem; }
+nav a { color: #fff; margin: 0 8px; }
+main { max-width: 900px; margin: auto; padding: 16px; }
+section { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+h2 { margin-top: 0; font-size: 1.2rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.card { border: 1px solid #d5dde3; border-top: 6px solid #94a3b8; border-radius: 10px; padding: 12px; }
+.card h3 { margin: 0 0 4px; }
+.card .percent { font-size: 2rem; font-weight: 700; }
+.card.safe { border-top-color: #15803d; }
+.card.risky { border-top-color: #d97706; }
+.card.shortage { border-top-color: #b91c1c; }
+progress { width: 100%; }
+form { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; align-items: end; }
+label { display: flex; flex-direction: column; font-size: .9rem; gap: 4px; }
+label.check { flex-direction: row; align-items: center; }
+input, select, button { font: inherit; padding: 8px; border: 1px solid #b6c2cb; border-radius: 8px; }
+button { background: #0f766e; color: #fff; border: 0; cursor: pointer; }
+.danger { background: #b91c1c; margin-top: 16px; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .8rem; }
+th, td { border: 1px solid #d5dde3; padding: 6px; text-align: center; }
+td.ABSENT { background: #fee2e2; }
+td.PRESENT { background: #dcfce7; }
+td.DUTY_LEAVE, td.MEDICAL { background: #fef3c7; }
+#message { position: sticky; top: 8px; padding: 12px; border-radius: 8px; background: #dcfce7; }
+#message.error { background: #fee2e2; }
+.result { font-weight: 600; }
+footer { text-align: center; font-size: .8rem; padding: 16px; color: #52606d; }

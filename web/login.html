@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bunk Buddy - Login</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/fun.css">
+</head>
+<body class="login-page">
+  <section class="login-box">
+    <div class="bounce">🐼</div>
+    <h1>Bunk Buddy</h1>
+    <p>Bunk smart, not hard 😎</p>
+    <p id="message" role="status" hidden></p>
+    <form id="loginForm">
+      <label>Username <input name="username" autocomplete="username" required></label>
+      <label>Password <input name="password" type="password" autocomplete="current-password" required></label>
+      <button value="login">Log in 🚀</button>
+      <button value="register" class="secondary">Sign up ✨</button>
+    </form>
+    <small>New here? Type a username and password (6+ characters), then tap Sign up.</small>
+  </section>
+  <script src="js/api.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>
