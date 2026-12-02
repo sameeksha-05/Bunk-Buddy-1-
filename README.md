@@ -1,24 +1,25 @@
-# Bunk Buddy
-Tracks attendance and warns students before it drops below 75%.
-25CSIP320: OOP with Java, Assignment 1 (Team 04)
+# 🐼 Bunk Buddy
 
-## Run
-Needs JDK 17 or later.
-- Windows: double-click `run.bat`
-- VS Code: open this folder and click Run on `src/com/attend/Main.java`
+Bunk Buddy is an attendance tracker for college students. It follows the
+real class timetable, lets you mark each class as present or absent, and
+tells you whether you can safely miss the next one.
 
-Then open http://localhost:8080
+## What it does
+- Shows the day's classes from the timetable, including 2-period labs
+- Marks each class present or absent with one tap
+- Calculates attendance per subject and overall
+- Shows how many classes you can miss, or must attend to reach 75%
+- Colours subjects 🟢 safe (85%+), 🟡 risky (75% to below 85%), 🔴 shortage (below 75%)
+- Adds funny quotes, party poppers and a bomb effect, plus a panda that reacts to your attendance
+- Includes a "What if?" calculator and a starting count for classes already held
+- Has login, so every user keeps their own attendance
+- Works as a website and as a terminal menu, using the same Java code and data
 
-The console menu runs in the same terminal. Choose 0 to stop the app.
+## Built with
+Java (built-in HttpServer), HTML, CSS, JavaScript, JUnit 5
 
-## Folders and owners
-| Member | Topic | Files |
-|---|---|---|
-| 1 | Arrays, recursion, inner class, menu, main | Main, menu/, tracker/AttendanceRegister, tracker/BunkCalculator |
-| 2 | Classes, interface | subject/Trackable, CourseComponent, TheoryCourse, IntegratedCourse |
-| 3 | Exceptions, validation | exception/ |
-| 4 | Threads | alert/, tracker/FacultyUpdateThread |
-| 5 | Enum, strings, tests | subject/AttendanceStatus, tracker/AttendanceRecord, test/ |
-| Shared | Website and login | auth/, server/, web/, tracker/AttendanceService, tracker/DataStore |
-
-Java files are inside `src/com/attend/`.
+## Java concepts used
+Packages, abstract class with 3-level inheritance, interface (default, static
+and private methods), overloaded constructors, 2D arrays, recursion, inner class,
+custom exceptions with try-catch-finally, multithreading (synchronized,
+wait/notify, join), enum, wrapper classes, string parsing, JUnit tests
